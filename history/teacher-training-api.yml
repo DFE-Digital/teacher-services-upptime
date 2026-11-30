@@ -1,7 +1,7 @@
 url: https://api.publish-teacher-training-courses.service.gov.uk/healthcheck
 status: up
 code: 200
-responseTime: 327
-lastUpdated: 2026-11-29T23:08:33.219Z
+responseTime: 464
+lastUpdated: 2026-11-30T23:09:15.653Z
 startTime: 2021-06-25T10:56:34.000Z
 generator: Upptime <https://github.com/upptime/upptime>
