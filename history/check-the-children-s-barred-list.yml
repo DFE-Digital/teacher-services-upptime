@@ -1,7 +1,7 @@
 url: https://check-the-childrens-barred-list.education.gov.uk/healthcheck
-status: down
-code: 500
-responseTime: 522
-lastUpdated: 2026-12-02T10:12:12.815Z
+status: up
+code: 200
+responseTime: 542
+lastUpdated: 2026-12-02T12:44:16.359Z
 startTime: 2024-02-02T09:35:43.744Z
 generator: Upptime <https://github.com/upptime/upptime>
