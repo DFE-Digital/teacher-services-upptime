@@ -610,17 +610,17 @@
     "url": "https://teacher-training-entitlement.education.gov.uk/healthcheck",
     "icon": "https://icons.duckduckgo.com/ip3/teacher-training-entitlement.education.gov.uk.ico",
     "slug": "teacher-training-entitlement",
-    "status": "down",
-    "uptime": "91.39%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
+    "status": "up",
+    "uptime": "91.38%",
+    "uptimeDay": "98.88%",
+    "uptimeWeek": "99.84%",
     "uptimeMonth": "84.69%",
-    "uptimeYear": "91.39%",
-    "time": 686,
-    "timeDay": 377,
-    "timeWeek": 419,
-    "timeMonth": 435,
-    "timeYear": 686,
+    "uptimeYear": "91.38%",
+    "time": 685,
+    "timeDay": 433,
+    "timeWeek": 430,
+    "timeMonth": 439,
+    "timeYear": 685,
     "dailyMinutesDown": {
       "2026-02-06": 565,
       "2026-02-05": 1440,
@@ -650,7 +650,7 @@
       "2026-11-02": 1440,
       "2026-11-01": 1440,
       "2026-10-31": 1440,
-      "2026-12-07": 2
+      "2026-12-07": 16
     }
   }
 ]
