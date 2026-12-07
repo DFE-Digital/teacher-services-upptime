@@ -1,7 +1,7 @@
 url: https://teacher-training-entitlement.education.gov.uk/healthcheck
-status: down
-code: 500
-responseTime: 375
-lastUpdated: 2026-12-07T21:04:06.168Z
+status: up
+code: 200
+responseTime: 544
+lastUpdated: 2026-12-07T21:20:14.354Z
 startTime: 2026-02-12T15:37:08.690Z
 generator: Upptime <https://github.com/upptime/upptime>
