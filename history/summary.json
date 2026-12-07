@@ -198,12 +198,12 @@
     "status": "up",
     "uptime": "99.59%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "99.94%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.66%",
     "uptimeYear": "99.69%",
     "time": 841,
     "timeDay": 407,
-    "timeWeek": 543,
+    "timeWeek": 564,
     "timeMonth": 2513,
     "timeYear": 892,
     "dailyMinutesDown": {
@@ -610,17 +610,17 @@
     "url": "https://teacher-training-entitlement.education.gov.uk/healthcheck",
     "icon": "https://icons.duckduckgo.com/ip3/teacher-training-entitlement.education.gov.uk.ico",
     "slug": "teacher-training-entitlement",
-    "status": "up",
-    "uptime": "91.36%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "81.83%",
-    "uptimeYear": "91.36%",
-    "time": 687,
-    "timeDay": 379,
-    "timeWeek": 423,
-    "timeMonth": 437,
-    "timeYear": 687,
+    "status": "down",
+    "uptime": "91.39%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "84.69%",
+    "uptimeYear": "91.39%",
+    "time": 686,
+    "timeDay": 377,
+    "timeWeek": 419,
+    "timeMonth": 435,
+    "timeYear": 686,
     "dailyMinutesDown": {
       "2026-02-06": 565,
       "2026-02-05": 1440,
@@ -649,7 +649,8 @@
       "2026-11-03": 1440,
       "2026-11-02": 1440,
       "2026-11-01": 1440,
-      "2026-10-31": 1440
+      "2026-10-31": 1440,
+      "2026-12-07": 2
     }
   }
 ]
