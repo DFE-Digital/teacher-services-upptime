@@ -149,6 +149,24 @@
     }
   },
   {
+    "name": "Compare and connect with similar schools",
+    "url": "https://compare-connect-similar-schools.education.gov.uk/healthcheck",
+    "icon": "https://icons.duckduckgo.com/ip3/compare-connect-similar-schools.education.gov.uk.ico",
+    "slug": "compare-and-connect-with-similar-schools",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
+  },
+  {
     "name": "Find a lost TRN",
     "url": "https://find-a-lost-trn.education.gov.uk/health",
     "icon": "https://icons.duckduckgo.com/ip3/find-a-lost-trn.education.gov.uk.ico",
@@ -263,6 +281,24 @@
       "2026-11-12": 8,
       "2026-11-24": 150
     }
+  },
+  {
+    "name": "Find and compare schools and colleges in England",
+    "url": "https://find-compare-schools-colleges.service.gov.uk/healthcheck",
+    "icon": "https://icons.duckduckgo.com/ip3/find-compare-schools-colleges.service.gov.uk.ico",
+    "slug": "find-and-compare-schools-and-colleges-in-england",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
   },
   {
     "name": "Get into teaching",
@@ -609,11 +645,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/teacher-training-entitlement.education.gov.uk.ico",
     "slug": "teacher-training-entitlement",
     "status": "up",
-    "uptime": "91.64%",
+    "uptime": "91.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
-    "uptimeYear": "91.64%",
+    "uptimeYear": "91.65%",
     "time": 681,
     "timeDay": 550,
     "timeWeek": 590,
