@@ -11,24 +11,24 @@ sites:
     url: https://www.apply-for-teacher-training.service.gov.uk/integrations/monitoring/all
   - name: Check a teacher's record
     url: https://check-a-teachers-record.education.gov.uk/health
+  - name: Compare and connect with similar schools
+    url: https://compare-connect-similar-schools.education.gov.uk/healthcheck
   - name: Check the children's barred list
     url: https://check-the-childrens-barred-list.education.gov.uk/healthcheck
   - name: Claim Additional Payments for Teachers
     url: https://claim-additional-teaching-payment.service.gov.uk/healthcheck
   - name: Claim funding for mentor training
     url: https://claim-funding-for-mentor-training.education.gov.uk/healthcheck/all
-  - name: Compare and connect with similar schools
-    url: https://compare-connect-similar-schools.education.gov.uk/healthcheck
   - name: Find a lost TRN
     url: https://find-a-lost-trn.education.gov.uk/health
   - name: Find a Teaching School Hub
     url: https://find-a-teaching-school-hub.education.gov.uk/healthcheck
+  - name: Find and compare schools and colleges in England
+    url: https://find-compare-schools-colleges.service.gov.uk/healthcheck
   - name: Find teacher training courses
     url: https://find-teacher-training-courses.service.gov.uk/healthcheck
   - name: Find postgraduate teacher training
     url: https://www.find-postgraduate-teacher-training.service.gov.uk/healthcheck
-  - name: Find and compare schools and colleges in England
-    url: https://find-compare-schools-colleges.service.gov.uk/healthcheck
   - name: Get into teaching
     url: https://getintoteaching.education.gov.uk/
   - name: Get into teaching - API
