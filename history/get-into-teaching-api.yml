@@ -1,7 +1,7 @@
 url: https://getintoteachingapi-production.teacherservices.cloud/api/operations/health_check
 status: up
 code: 200
-responseTime: 358
-lastUpdated: 2026-12-25T23:06:52.581Z
+responseTime: 500
+lastUpdated: 2026-12-26T23:06:38.890Z
 startTime: 2021-06-25T10:56:27.000Z
 generator: Upptime <https://github.com/upptime/upptime>
